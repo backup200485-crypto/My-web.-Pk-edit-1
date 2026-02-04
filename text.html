@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PK Edits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with PK Edits -->
+        <header class="header">
+            <h1 class="title">PK Edits</h1>
+        </header>
+
+        <!-- Floating Logos Background -->
+        <div class="floating-logos">
+            <div class="logo adobe"><i class="fab fa-adobe"></i></div>
+            <div class="logo capcut">CapCut</div>
+            <div class="logo after-effects">AE</div>
+            <div class="logo blender"><i class="fas fa-cube"></i></div>
+            <div class="logo adobe"><i class="fab fa-adobe"></i></div>
+            <div class="logo capcut">CapCut</div>
+            <div class="logo after-effects">AE</div>
+            <div class="logo blender"><i class="fas fa-cube"></i></div>
+        </div>
+
+        <!-- Tabs Section -->
+        <div class="tabs-container">
+            <!-- Square Tab -->
+            <div class="tab square-tab active" data-tab="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </div>
+
+            <!-- Rectangle Tabs -->
+            <div class="tab rectangle-tab" data-tab="apps">
+                <i class="fas fa-mobile-alt"></i>
+                <span>Apps</span>
+            </div>
+
+            <div class="tab rectangle-tab" data-tab="templates">
+                <i class="fas fa-layer-group"></i>
+                <span>Templates</span>
+            </div>
+        </div>
+
+        <!-- Content Sections -->
+        <div class="content-container">
+            <div class="content active" id="home-content">
+                <h2>Welcome to PK Edits</h2>
+                <p>Professional video editing resources and tools</p>
+                <div class="featured">
+                    <div class="feature-card">
+                        <h3>Adobe Suite</h3>
+                        <p>Premiere Pro, After Effects, Photoshop</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>CapCut</h3>
+                        <p>Mobile & Desktop video editing</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Blender</h3>
+                        <p>3D animation and VFX</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content" id="apps-content">
+                <h2>Editing Apps</h2>
+                <div class="apps-grid">
+                    <div class="app-card">
+                        <div class="app-icon adobe-icon">
+                            <i class="fab fa-adobe"></i>
+                        </div>
+                        <h3>Adobe Creative Cloud</h3>
+                        <p>Professional editing suite</p>
+                    </div>
+                    <div class="app-card">
+                        <div class="app-icon capcut-icon">
+                            <span>CC</span>
+                        </div>
+                        <h3>CapCut</h3>
+                        <p>Free video editor</p>
+                    </div>
+                    <div class="app-card">
+                        <div class="app-icon ae-icon">
+                            <span>AE</span>
+                        </div>
+                        <h3>After Effects</h3>
+                        <p>Motion graphics & VFX</p>
+                    </div>
+                    <div class="app-card">
+                        <div class="app-icon blender-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3>Blender</h3>
+                        <p>3D creation suite</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content" id="templates-content">
+                <h2>Editing Templates</h2>
+                <div class="templates-grid">
+                    <div class="template-card">
+                        <h3>Intro Templates</h3>
+                        <p>Professional video intros</p>
+                        <span class="badge adobe-badge">Adobe</span>
+                    </div>
+                    <div class="template-card">
+                        <h3>Transition Packs</h3>
+                        <p>Smooth scene transitions</p>
+                        <span class="badge capcut-badge">CapCut</span>
+                    </div>
+                    <div class="template-card">
+                        <h3>Motion Graphics</h3>
+                        <p>Animated elements</p>
+                        <span class="badge ae-badge">After Effects</span>
+                    </div>
+                    <div class="template-card">
+                        <h3>3D Models</h3>
+                        <p>Ready-to-use 3D assets</p>
+                        <span class="badge blender-badge">Blender</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
